@@ -1,0 +1,14 @@
+{
+  "currency": "USD",
+  "source": "test pricing",
+  "models": {
+    "cheap": {
+      "input_per_million": 1,
+      "output_per_million": 2
+    },
+    "frontier": {
+      "input_per_million": 10,
+      "output_per_million": 30
+    }
+  }
+}

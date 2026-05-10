@@ -1,0 +1,65 @@
+{
+  "name": "llmcost",
+  "version": "0.1.0",
+  "description": "Local cost profiler for LLM and AI-agent usage logs.",
+  "type": "module",
+  "bin": {
+    "llmcost": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "docs",
+    "pricing.sample.json"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "check": "npm run typecheck && npm test && npm run build",
+    "format:check": "prettier \"**/*.{md,json,yml,yaml,ts}\" --check",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run check",
+    "llmcost": "tsx src/cli.ts"
+  },
+  "keywords": [
+    "llm-cost",
+    "ai-agent",
+    "finops",
+    "token-usage",
+    "latency",
+    "developer-tools"
+  ],
+  "homepage": "https://github.com/David-Wu1119/llmcost#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/David-Wu1119/llmcost.git"
+  },
+  "bugs": {
+    "url": "https://github.com/David-Wu1119/llmcost/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.18.0"
+  },
+  "packageManager": "pnpm@10.11.0",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.3",
+    "prettier": "^3.8.3",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.15"
+  }
+}

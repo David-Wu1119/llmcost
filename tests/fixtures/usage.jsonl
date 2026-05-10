@@ -1,0 +1,2 @@
+{"model":"cheap","input_tokens":1000,"output_tokens":500,"latency_ms":1000,"status":"ok","step":"plan"}
+{"model":"frontier","input_tokens":2000,"output_tokens":1000,"latency_ms":40000,"retry":true,"status":"error","step":"repair"}

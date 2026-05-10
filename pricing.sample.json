@@ -1,0 +1,14 @@
+{
+  "currency": "USD",
+  "source": "sample pricing for tests and demos; replace with current provider pricing before billing decisions",
+  "models": {
+    "sample-cheap": {
+      "input_per_million": 0.1,
+      "output_per_million": 0.4
+    },
+    "sample-frontier": {
+      "input_per_million": 5,
+      "output_per_million": 15
+    }
+  }
+}
